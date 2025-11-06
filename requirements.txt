@@ -1,0 +1,6 @@
+streamlit
+sumy
+textblob
+python-docx
+PyPDF2
+nltk
